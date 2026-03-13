@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore | Premium Catalog</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Tech<span>Store</span></h1>
+            <p>Descubre el futuro de la tecnología con nuestra selección exclusiva de productos de alto rendimiento.</p>
+        </header>
+
+        <section class="controls">
+            <div class="search-box">
+                <input type="text" id="buscador" placeholder="¿Qué estás buscando hoy?">
+            </div>
+            
+            <div class="filter-box" style="display: flex; gap: 10px;">
+                <select id="filtroCategoria">
+                    <option value="todos">Todas las categorías</option>
+                    <option value="Tecnología">Tecnología</option>
+                    <option value="Accesorios">Accesorios</option>
+                    <option value="Audio">Audio</option>
+                </select>
+                <button id="btnCargar">
+                    <span>Actualizar</span>
+                </button>
+            </div>
+        </section>
+
+        <div id="mensaje" class="status-msg"></div>
+        
+        <div id="loader" class="grid hidden">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+        </div>
+
+        <main id="listaProductos" class="grid">
+            <!-- Los productos se inyectan aquí -->
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
